@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Hello There o/</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+
+	<body>
+		<header id="topOfPage">Welcome To This Webpage</header>
+		<nav>
+			<ul>
+				<li><a href="#about">About</a></li>
+				<li><a href="#reminder">Reminder</a></li>
+			</ul>
+		</nav>
+
+		<main>
+			<section id="about">
+				<h2>About</h2>
+				<p>This is a webpage I'm making for a Coursera course. I coded this entirely by hand (no AI!).</p>
+
+				<h3>Check out this unordered list:</h3>
+				<ul>
+					<li>Thing 1</li>
+					<li>A Thing</li>
+					<li>Secret Third Item</li>
+				</ul>
+
+				<h3>And here's an ordered list:</h3>
+				<ol>
+					<li>One</li>
+					<li>Two</li>
+					<li>Three</li>
+				</ol>
+
+				<h3>Here's an image I made for a personal project</h3>
+				<img src="https://raw.githubusercontent.com/gist/Eva096/331814738d35cbda5cbcfc1a2639389a/raw/d9f392a2a9e4a1cd54d0c169c5e067ac2bbd7a44/ScarletWingIcon.svg" title="Look at this image!" alt="An icon that's meant to look like both a wing and an eye">
+			</section>
+
+			<section id="reminder">
+				<h2>This page can save a message for you!</h2>
+				<p>
+					I have a short memory, so I like to write things down where I won't forget them<br>
+					If you're forgetful too, why don't you let me remember your message?<br>
+					Please keep it brief though (under 30 characters)!<br>
+				</p>
+
+				<input type="text" id="messageToStore" name="messageToStore">
+				<button type="button" id="reminderButton" name="reminderButton">Save My Message!</button>
+
+
+				<h3>Here's that message you wanted to remember:</h3>
+				<p id="storedMessage">(You didn't give me anything yet)</p>
+				<script src="script.js"></script>
+			</section>
+		</main>
+
+		<footer>
+			(there's nothing here, why don't you go back to the <a href="#topOfPage">top</a>)
+		</footer>
+	</body>
+</html>
